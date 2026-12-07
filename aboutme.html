@@ -9,38 +9,46 @@
   <link rel="stylesheet" href="Resources/CSS/index.css">
   <script defer src="Resources/js/edition.js"></script>
 </head>
-<body>
+<body class="profile">
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <a class="logo" href="index.html" aria-label="SC — Sydney Cheng home">SC<span class="star"></span></a>
-    <nav aria-label="Portfolio" class="clock off">
-      <a href="index.html">On the clock</a>
-      <a href="aboutme.html" aria-current="page">Off the clock</a>
-    </nav>
     <div class="links">
       <a href="cookie-crumbs.html">Cookie Crumbs</a>
       <a href="resume.html">Résumé <span aria-hidden="true">↗</span></a>
+      <a href="mailto:sydneygcheng@gmail.com">Email me <span aria-hidden="true">↗</span></a>
     </div>
   </header>
   <main id="main">
     <section class="hero">
       <div class="intro">
-        <nav class="label topics" aria-label="Off the clock sections"><a href="#travel">Travel</a> / <a href="#baking">Baking</a> / <a href="#music">Music</a></nav>
         <h1>Sydney Cheng</h1>
-        <p class="deck">Out of office, <mark>camera in hand.</mark></p>
-        <p class="bio">I bake for friends, sing, and play guitar. When I travel, I bring my camera along for everything from snowy mornings to afternoons by the water.</p>
-        <div class="actions">
-          <a class="pill" href="cookie-crumbs.html">Cookie Crumbs <span aria-hidden="true">→</span></a>
-          <a href="mailto:sydneygcheng@gmail.com">Email me <span aria-hidden="true">↗</span></a>
-        </div>
+        <p class="thesis">I like making things <mark>work better for people.</mark></p>
+        <p class="bio">I’m drawn to problems that call for creativity, precision, and a little patience. At BlackRock, I bring people together to launch investment funds. Outside of work, I’m usually making something, learning something, or traveling somewhere new with a camera.</p>
+        <p class="location label">
+          <svg aria-hidden="true" width="17" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10Q20 15 12 22Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+          New York, NY
+        </p>
       </div>
       <div class="portrait">
         <span class="waterfront"><img src="Resources/photos/waterfront.webp" alt="Sydney smiling by the water with a camera in her hands"></span>
         <span class="star"></span>
       </div>
     </section>
+    <div class="divider">
+      <nav aria-label="Portfolio" class="clock off">
+        <a href="index.html">On the clock</a>
+        <a href="aboutme.html" aria-current="page">Off the clock</a>
+      </nav>
+    </div>
     <section class="topic" id="travel" aria-labelledby="travel-heading">
-      <div class="section-head"><h2 id="travel-heading">Travel</h2><span class="label">01 &nbsp;/&nbsp; 03</span></div>
+      <div class="section-head">
+        <h2 id="travel-heading"><mark>Travel</mark></h2>
+        <nav class="topics" aria-label="More off the clock sections">
+          <a href="#baking">Baking ↓</a>
+          <a href="#music">Music ↓</a>
+        </nav>
+      </div>
       <div class="gallery">
         <a href="Resources/photos/jump.webp"><img loading="lazy" src="Resources/photos/jump.webp" alt="A swimmer leaping from a boulder into the sea">Midair</a>
         <a href="Resources/photos/rocks.webp"><img loading="lazy" src="Resources/photos/rocks.webp" alt="Sunlight on turquoise water in a narrow gap between boulders">Between boulders</a>
@@ -52,7 +60,7 @@
       </div>
     </section>
     <section class="topic" id="baking" aria-labelledby="baking-heading">
-      <div class="section-head"><h2 id="baking-heading">Baking</h2><span class="label">02 &nbsp;/&nbsp; 03</span></div>
+      <div class="section-head"><h2 id="baking-heading">Baking</h2><a class="back" href="#travel">Travel ↑</a></div>
       <div class="gallery">
         <a class="feature piping" href="Resources/photos/decorating.webp"><img src="Resources/photos/decorating.webp" alt="Sydney piping green leaves around pink roses on a cake">Finishing touches</a>
         <a class="feature" href="Resources/photos/roses.webp"><img src="Resources/photos/roses.webp" alt="Pink frosting roses and tiny purple flowers on an ivory cake">Piped roses</a>
@@ -63,7 +71,7 @@
       </div>
     </section>
     <section class="topic" id="music" aria-labelledby="music-heading">
-      <div class="section-head"><h2 id="music-heading">Music</h2><span class="label">03 &nbsp;/&nbsp; 03</span></div>
+      <div class="section-head"><h2 id="music-heading">Music</h2><a class="back" href="#travel">Travel ↑</a></div>
       <div class="gallery">
         <a href="Resources/photos/guitar.webp"><img loading="lazy" src="Resources/photos/guitar.webp" alt="Sydney singing into a microphone and playing a white electric guitar for an audience">Vocals &amp; electric guitar</a>
       </div>
