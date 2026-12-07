@@ -92,8 +92,11 @@ details a,article a { text-decoration: underline; text-underline-offset: .2em }
 footer { border-top: 1px solid var(--line); margin-top: calc(1 * var(--unit)); padding: .6em 0 }
 footer .label { font-size: max(.69rem,.7em); letter-spacing: .14em }
 footer a { font: italic 1em var(--serif) }
-.gallery { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5%; padding-bottom: .35em; font: italic clamp(1.05rem,1.55vw,1.4rem) var(--serif) }
+.gallery { display: grid; grid-template-columns: repeat(4,1fr); gap: 1em 1.5%; padding-bottom: .35em; font: italic clamp(1.05rem,1.55vw,1.4rem) var(--serif) }
 .gallery img { display: block; width: 100%; aspect-ratio: 2.4; object-fit: cover; border-radius: 4px; margin-bottom: .4em; transition: transform .3s }
+.gallery .feature { grid-column: span 2 }
+.gallery .feature img { object-position: 50% 61%; aspect-ratio: 2.15 }
+.gallery .feature + .feature img { object-position: 50% 42% }
 .gallery a:hover img { transform: translateY(-4px) rotate(-1deg) }
 dialog { padding: 0; background: var(--paper); color: inherit; border: 0; width: min(90vw,880px) }
 dialog::backdrop { background: #0a1832cf }
@@ -156,6 +159,9 @@ article ul { padding-left: 1.3em }
   .label { font-size: .7rem }
   .gallery { font-size: 1rem; padding-bottom: 1rem }
   .gallery img { aspect-ratio: 1.24 }
+  .gallery .feature img { aspect-ratio: 1.65 }
+  .kitchen h2 { font-size: 1.35rem }
+  .kitchen .label { white-space: nowrap; margin-left: .5rem }
   footer { flex-wrap: wrap; padding-block: 1rem }
   footer .label { font-size: .63rem }
   footer a { font-size: .9rem }
