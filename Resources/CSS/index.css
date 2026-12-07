@@ -80,7 +80,7 @@ mark { color: inherit; background: linear-gradient(transparent 58%,var(--sage) 5
 [aria-hidden] { display: inline-block; font: 1.32em/.8 Arial,sans-serif; margin-left: .23em; transition: transform .25s }
 a:hover [aria-hidden],summary:hover [aria-hidden] { transform: translate(2px,-2px) }
 .pill:hover span { transform: translateX(4px) }
-#work,.kitchen { border-top: 1px solid }
+#work,.topic { border-top: 1px solid }
 .section-head { padding: calc(1.15 * var(--unit)) 0 }
 h2 { font: clamp(1.5rem,2.5vw,2.2rem)/1.15 var(--serif); letter-spacing: -.035em }
 .section-head .label { font-size: clamp(.72rem,1vw,.9rem) }
@@ -96,10 +96,21 @@ footer .label { font-size: max(.69rem,.7em); letter-spacing: .14em }
 footer a { font: italic 1em var(--serif) }
 .gallery { display: grid; grid-template-columns: repeat(4,1fr); gap: 1em 1.5%; padding-bottom: .35em; font: italic clamp(1.05rem,1.55vw,1.4rem) var(--serif) }
 .gallery img { display: block; width: 100%; aspect-ratio: 2.4; object-fit: cover; border-radius: 4px; margin-bottom: .4em; transition: transform .3s }
-.gallery .music { grid-column: span 2 }
-.gallery .feature img { object-position: 50% 61%; aspect-ratio: 1 }
+.topics { display: flex; align-items: center; gap: 1.35em }
+.topics a { padding: .5em 0; text-decoration: underline; text-underline-offset: .35em }
+.topics a:hover { background: var(--sage) }
+.topic { scroll-margin-top: 1rem; margin-bottom: clamp(1.5rem,3.5vw,3rem) }
+#baking .gallery { grid-template-columns: repeat(3,1fr) }
+#baking .gallery img { aspect-ratio: 1.45 }
+#music .gallery { display: block }
+#music .gallery a { display: block }
+#music .gallery img { aspect-ratio: 2.65; object-position: 50% 39% }
+#travel .gallery img { aspect-ratio: .8 }
+#travel .gallery a:first-child { grid-column: span 2 }
+#travel .gallery a:first-child img { aspect-ratio: 1.65 }
+.gallery .feature img { object-position: 50% 61% }
 .gallery .piping img { object-position: 50% 45% }
-.gallery .music img { object-position: 50% 42%; aspect-ratio: 2.063 }
+
 .gallery a:hover img { transform: translateY(-4px) rotate(-1deg) }
 dialog { padding: 0; background: var(--paper); color: inherit; border: 0; width: min(90vw,880px) }
 dialog::backdrop { background: #0a1832cf }
@@ -136,7 +147,9 @@ article ul { padding-left: 1.3em }
   .clock a { padding: .8em .3em }
   header::after { content: ""; flex-basis: 100%; height: 0; order: 2; margin-bottom: -.4rem }
   .label span { margin: 0 1em }
-  .gallery { grid-template-columns: repeat(2,1fr); gap: 1rem }
+  .gallery,#baking .gallery { grid-template-columns: repeat(2,1fr); gap: 1rem }
+  #baking .gallery img { aspect-ratio: 1.1 }
+  #music .gallery img { aspect-ratio: 1.52 }
   .actions { gap: 1.6em }
   .bookmarks a,summary { grid-template-columns: 1fr auto; gap: .4rem 1rem }
   .bookmarks .label,summary strong { grid-column: 1 }
@@ -162,9 +175,9 @@ article ul { padding-left: 1.3em }
   .label { font-size: .7rem }
   .gallery { font-size: 1rem; padding-bottom: 1rem }
   .gallery img { aspect-ratio: 1.24 }
-  .gallery .music img { aspect-ratio: 1.65 }
-  .kitchen h2 { font-size: 1.35rem }
-  .kitchen .label { white-space: nowrap; margin-left: .5rem }
+  .topics { justify-content: center }
+  .topic h2 { font-size: 1.35rem }
+  .topic .label { white-space: nowrap; margin-left: .5rem }
   footer { flex-wrap: wrap; padding-block: 1rem }
   footer .label { font-size: .63rem }
   footer a { font-size: .9rem }
