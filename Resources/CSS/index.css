@@ -52,6 +52,7 @@ header { position: relative; border-bottom: 1px solid; padding: max(12px,1.08em)
   text-align: center;
 }
 .clock a { padding: .62em 1.57em; border-radius: inherit; white-space: nowrap }
+.clock a:focus-visible { outline: none; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .23em }
 .clock::before {
   content: "";
   position: absolute;
