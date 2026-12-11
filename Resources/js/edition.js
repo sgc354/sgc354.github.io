@@ -1,3 +1,35 @@
+const clock = document.querySelector('.divider .clock');
+if (clock) {
+  // Carry the switch's viewport position across the two static pages, including file previews.
+  const position = /^#clock-top=(-?\d+)$/.exec(location.hash);
+  if (position) {
+    function alignSwitch() {
+      const target = scrollY + clock.getBoundingClientRect().top - Number(position[1]);
+      if (target > document.documentElement.scrollHeight - innerHeight) {
+        document.body.style.minHeight = `calc(100dvh + ${Math.ceil(target)}px)`;
+      }
+      window.scrollTo({ top: target, behavior: 'instant' });
+    }
+    alignSwitch();
+    // Recheck once the heading font has reached its final metrics.
+    document.fonts.ready.then(alignSwitch);
+    history.replaceState(history.state, '', location.pathname + location.search);
+    clock.querySelector('[aria-current]').focus({ preventScroll: true });
+    clock.classList.add('switching');
+  }
+
+  clock.addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (!link || event.defaultPrevented || event.button !== 0 ||
+        event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (link.hasAttribute('aria-current')) return;
+    const destination = new URL(link.href);
+    destination.hash = 'clock-top=' + Math.round(clock.getBoundingClientRect().top);
+    location.assign(destination);
+  });
+}
+
 const printButton = document.querySelector('#print');
 if (printButton) {
   printButton.hidden = false;
