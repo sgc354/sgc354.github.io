@@ -9,9 +9,9 @@
 
 ## Site structure
 
-- `index.html` is On the Clock. It features a professional portrait and expandable work summaries.
-- `aboutme.html` is Off the Clock. It features the waterfront portrait and galleries in this order — Travel, Baking, Music.
-- The two pages share the same name, bio, and New York, NY location. Update both copies together. Keep the clock switch below the location and in the same position across views. Use real links and mark the active page with `aria-current="page"`.
+- `index.html` is On the Clock. It features expandable work summaries.
+- `aboutme.html` is Off the Clock. It features galleries in this order — Travel, Baking, Music.
+- The two pages share the same name, bio, and New York, NY location. Keep both introductions centered and portrait-free. Use the bundled Fraunces subsets for the name, with Cheng in italic. Update both copies together. Keep the clock switch below the location and in the same position across views. Use real links and mark the active page with `aria-current="page"`.
 - `cookie-crumbs.html` collects bookmarks. `resume.html` is the printable résumé. Check both when changing shared styles.
 - Edit `Resources/CSS/index.css` for styling and `Resources/js/edition.js` for gallery and print behavior. Legacy Bootstrap files are unused.
 
@@ -19,7 +19,7 @@
 
 Write in Sydney’s first-person voice. Keep it warm, approachable, and quietly ambitious. The shared opening line is “I like making things work better for people.” Ground professional claims in Sydney’s résumé and personal details in what she has shared.
 
-Preserve the Sunday Edition look with oversized editorial serif headings, restrained italic highlights, fine rules, oval portraits, and generous whitespace. Use the existing CSS variables.
+Preserve the Sunday Edition look with oversized editorial serif headings, restrained italic highlights, fine rules, and generous whitespace. Use the existing CSS variables.
 
 | Role | Hex | Source |
 | --- | --- | --- |

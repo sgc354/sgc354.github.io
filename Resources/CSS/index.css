@@ -1,3 +1,18 @@
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-normal.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+}
+
 :root {
   --paper: #faf8f0;
   --ink: #122444;
@@ -55,26 +70,27 @@ header { position: relative; border-bottom: 1px solid; padding: max(12px,1.08em)
 .profile { width: min(84%, 1140px) }
 .profile header { padding: 1rem 0; font-size: 1rem }
 .profile .links { gap: clamp(1rem, 3vw, 2.5rem) }
-.hero { display: grid; grid-template-columns: 68% 23%; justify-content: space-between; align-items: center; padding: clamp(2rem, 3vw, 2.75rem) 4% 2rem 0 }
-.intro h1 { font-size: min(7.8vw, 6.65rem); margin: 0 0 .14em -.045em; letter-spacing: -.055em }
+.hero { text-align: center; padding: clamp(2rem, 3.3vw, 3.25rem) 0 clamp(1.5rem, 2.5vw, 2.5rem) }
+.intro h1 {
+  font: 500 min(13.5vw, 7.75rem)/1.06 "Fraunces", var(--serif);
+  margin: 0 0 .2em;
+  letter-spacing: -.035em; word-spacing: .065em;
+}
+.intro h1 span { font-style: italic }
 .thesis { font: italic clamp(1.4rem, 2.38vw, 2.05rem)/1.2 var(--serif); letter-spacing: -.025em; text-wrap: balance }
-.location { display: flex; gap: .5rem; align-items: center; font-size: .82rem }
+.location { display: flex; justify-content: center; gap: .5rem; align-items: center; font-size: .82rem }
 .location svg { margin: 0 }
 .divider { display: flex; align-items: center; gap: min(2vw, 24px); margin-bottom: 1rem }
 .divider::before,.divider::after { content: ""; height: 1px; background: currentColor; flex: 1 }
 .divider .clock { position: relative; left: auto; transform: none; isolation: isolate; font-size: 1rem; width: min(100%, 22rem); flex-basis: auto; margin: 0; order: 0 }
 .divider .clock a { padding: .8em .25em }
-.portrait { position: relative; aspect-ratio: .807 }
-.portrait img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; border-radius: 50% / 40.35% }
-.waterfront { position: absolute; inset: 0; overflow: hidden; border-radius: 50% / 40.35% }
-.waterfront img { width: 135%; height: auto; left: -17.5%; top: -37%; border-radius: 0 }
 .label { font: 500 clamp(.75rem,1.1vw,.98rem)/1.4 "Courier New",monospace; text-transform: uppercase; letter-spacing: .08em }
 .label span { margin: 0 2.6em }
 h1 { font: normal calc(9.25 * var(--unit))/1.04 var(--serif); letter-spacing: -.048em; margin: .1em 0 .18em -.047em }
 .deck { font: italic clamp(1.4rem,2.67vw,2.34rem)/1.2 var(--serif); letter-spacing: -.028em }
 mark { color: inherit; background: linear-gradient(transparent 58%,var(--sage) 58% 95%,transparent 95%) }
 details,.bookmarks { font-size: clamp(1rem,1.63vw,1.43rem); line-height: 1.45 }
-.bio { font-size: clamp(1rem,1.38vw,1.2rem); line-height: 1.5; margin: .8em 0 1.2em; max-width: 36em; text-wrap: pretty }
+.bio { font-size: clamp(1rem,1.38vw,1.2rem); line-height: 1.5; margin: .9em auto 1.2em; max-width: 43em; text-wrap: balance }
 
 .pill { background: var(--ink); color: white; padding: .82em 1.35em; border-radius: 3em; transition: background .25s, color .25s }
 .pill:hover { background: var(--sage); color: var(--ink) }
@@ -139,7 +155,6 @@ article ul { padding-left: 1.3em }
 @media (max-width: 880px) {
   .links { gap: 1.3em }
   .clock a { padding-inline: 1.1em }
-  .hero { grid-template-columns: 65% 28%; padding-right: 1% }
   .deck { max-width: 93% }
   .section-head { padding-block: 1rem }
   .gallery img { aspect-ratio: 1.6 }
@@ -166,17 +181,13 @@ article ul { padding-left: 1.3em }
   .profile header { padding: .4rem 0; font-size: .85rem }
   .profile header::after { display: none }
   .profile .links { font-size: clamp(.72rem,3.2vw,.9rem); gap: 3.2vw }
-  .hero { display: flex; flex-direction: column-reverse; padding: 1.4rem 0; text-align: center }
-  .intro h1 { font-size: 14vw; margin: 0 0 .22em }
-  .portrait { width: min(29vw,9rem); margin-bottom: 1rem }
-  .location { justify-content: center }
   .divider { margin-bottom: .5rem }
   .divider .clock { width: min(80%, 20rem); font-size: clamp(.8rem, 3.6vw, .94rem) }
   h1 { font-size: 14.4vw; margin: .16em 0; white-space: nowrap }
   .intro .label,h1 { text-align: center }
   .deck { max-width: none }
   .deck { font-size: clamp(1.4rem,6.4vw,1.8rem); text-wrap: balance }
-  .bio { margin: .8rem auto 1rem; text-wrap: balance; line-height: 1.42 }
+  .bio { margin: .8rem auto 1rem; text-wrap: pretty; line-height: 1.48 }
   .links a,footer a { display: inline-flex; min-height: 44px; align-items: center }
   .links { gap: 1rem; font-size: .9rem }
   .crumbs { padding: 2rem 0 }
