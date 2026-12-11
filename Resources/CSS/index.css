@@ -125,8 +125,7 @@ footer a { font: italic 1em var(--serif) }
 #music .gallery a { display: block }
 #music .gallery img { aspect-ratio: 2.65; object-position: 50% 39% }
 #travel .gallery img { aspect-ratio: .8 }
-#travel .gallery a:first-child { grid-column: span 2 }
-#travel .gallery a:first-child img { aspect-ratio: 1.65 }
+#travel .gallery a:first-child img { object-position: 32% center }
 .gallery .feature img { object-position: 50% 61% }
 .gallery .piping img { object-position: 50% 45% }
 
