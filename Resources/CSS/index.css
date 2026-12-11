@@ -121,9 +121,9 @@ footer a { font: italic 1em var(--serif) }
 .topic { scroll-margin-top: 1rem; margin-bottom: clamp(1.5rem,3.5vw,3rem) }
 #baking .gallery { grid-template-columns: repeat(3,1fr) }
 #baking .gallery img { aspect-ratio: 1.45 }
-#music .gallery { display: block }
-#music .gallery a { display: block }
-#music .gallery img { aspect-ratio: 2.65; object-position: 50% 39% }
+#music .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+#music .gallery img { aspect-ratio: 1.5 }
+#music .gallery a:last-child img { object-position: center 80% }
 #travel .gallery img { aspect-ratio: .8 }
 #travel .gallery a:first-child img { object-position: 32% center }
 .gallery .feature img { object-position: 50% 61% }
@@ -168,7 +168,7 @@ article ul { padding-left: 1.3em }
   .label span { margin: 0 1em }
   .gallery,#baking .gallery { grid-template-columns: repeat(2,1fr); gap: 1rem }
   #baking .gallery img { aspect-ratio: 1.1 }
-  #music .gallery img { aspect-ratio: 1.52 }
+  #music .gallery { grid-template-columns: 1fr }
 
   .bookmarks a,summary { grid-template-columns: 1fr auto; gap: .4rem 1rem }
   .bookmarks .label,summary strong { grid-column: 1 }
