@@ -1,149 +1,89 @@
-<!DOCTYPE HTML>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-    <title>About | Sydney Cheng</title>
-    <link href="./Resources/CSS/index.css" type="text/css" rel="stylesheet">
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
-    <!--<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-    -->
-    <link rel="apple-touch-icon" sizes="180x180" href="./Resources/favicon_io/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="./Resources/favicon_io/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./Resources/favicon_io/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link href="./Resources/CSS/bootstrap.min.css" type="text/css" rel="stylesheet">
-    <link href='https://fonts.googleapis.com/css?family=Source+Sans+Pro' rel='stylesheet' type='text/css'>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f0">
+  <title>Off the clock — Sydney Cheng</title>
+  <link rel="icon" href="Resources/favicon_io/favicon.ico">
+  <link rel="stylesheet" href="Resources/CSS/index.css">
+  <script defer src="Resources/js/edition.js"></script>
 </head>
-<body style="background-color: white;">
-
-    <header class="blog-header py-1" style="background-color: #0C1C40;"> <!-- add bg-secondary -->
-        <div class="row flex-nowrap justify-content-between align-items-center mx-2">
-          <div class="col-4 d-flex justify-content-start pt-1">
-            <a class="text-light nounderline" style="font-size: 24px" href="./aboutme.html">About me</a>
-          </div>
-          <div class="col-4 text-center">
-            <a class="blog-header-logo text-light nounderline" href="./index.html" style="font-family: 'Source Sans Pro'; font-size: 36px">Sydney Cheng</a>
-          </div>
-          <div class="col-4 d-flex justify-content-end align-items-center">
-              <!-- <div class="col-2"> --> 
-              <a class = "pr-3" href="https://www.linkedin.com/in/sydney-cheng/" target ="_blank"><img src="./Resources/icon_linkedin.svg" width="30" height="30"></a>
-            <!-- </div> --> 
-                <!-- <div class="col-2"> --> 
-              <a href="mailto: sydney.cheng@stern.nyu.edu"> <img src="./Resources/envelope.svg" width="30" height="30"></a>
-                <!-- </div> --> 
-            </div>
-        </div>
-      </header>
-
-
-    <div class="container">
-
-        <div class="row py-5 row align-items-center">
-            <div class="col-4">
-              <img src="./Resources/Sydney_headshot_edit.jpg" class = "img-thumbnail border-0" style="max-width: 100%;
-              height: auto">
-            </div>
-            <div class="col-8">
-              <h1>Hi there! I'm Sydney</h1>
-              <div class="text-muted">
-              <p>I'm currently an undergraduate student at NYU Stern School of Business, concentrating in marketing and computing & data science and minoring in psychology. I am passionate about social impact and sustainability, as well as innovation and entrepreneurship. I strongly believe that business can and should be used to make the world better. 
-
-              </br></br>The desire to learn new things and build meaningful relationships with people are what drive me. Although I’m not sure exactly what industry I see myself in for the next 10 years, I know that I want to use my skills to have real, positive impact on others and the world. </p>
-              </div>
-            </div>
-        </div>
-      
-
-        <div class = "row py-3 row align-items-center">
-          <div class="col-7">
-            <h3>Interests and Hobbies</h3>
-            <p class = "text-muted">Two of my biggest hobbies are cooking and baking. Check out the gallery on the right for some of my homemade creations. I love food because it has the power to inspire joy and to bring people together!
-
-            </br></br>I enjoy rock climbing, guitar, the outdoors, and travelling. I was also a puppy raiser for the Guide Dog Foundation. 
-              </p>
-          </div>
-          
-          <div class = "col-5">
-            <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
-              <div class="carousel-inner">
-                <div class="carousel-item active">
-                  <img src="./Resources/tart.jpg" class="d-block w-100" alt="blackberry tart">
-                </div>
-                <div class="carousel-item">
-                  <img src="./Resources/pikachu_cake.JPG" class="d-block w-100" alt="blackberry waffles">
-                </div>
-                <div class="carousel-item">
-                  <img src="./Resources/lavender_macarons.jpg" class="d-block w-100" alt="ube crepe">
-                </div>
-                <div class="carousel-item">
-                  <img src="./Resources/banana_bread.jpg" class="d-block w-100" alt="ube crepe">
-                </div>
-                <div class="carousel-item">
-                  <img src="./Resources/funfetti_cake.jpg" class="d-block w-100" alt="ube crepe">
-                </div>
-              </div>
-              <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="sr-only">Previous</span>
-              </a>
-              <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="sr-only">Next</span>
-              </a>
-            </div>
-          </div>
+<body class="profile">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="logo" href="index.html" aria-label="SGC — Sydney Cheng home">SGC</a>
+    <div class="links">
+      <a href="cookie-crumbs.html">Cookie Crumbs</a>
+      <a href="resume.html">Résumé <span aria-hidden="true">↗</span></a>
+      <a href="mailto:sydneygcheng@gmail.com">Email me <span aria-hidden="true">↗</span></a>
     </div>
-
-    <div class = "row py-3 row align-items-center">
-      <div class="col">
-        <h3 class = "text-left">Why business?</h3>
-        <p class = "text-muted text-left">Going into university, I thought I would be a pre-med student. However, something about NYU Stern’s unique qualities piqued my attention - especially its New York City location and flexible study abroad opportunities. 
-        </br></br>
-          When I got in, I thought that I would still follow the pre-med track while pursuing my B.S in business. However, I realized that what drew me to medicine in the first place wasn’t medicine itself  - it was the chance to use my skills to help people. One of my mentors (with a  background in finance, who now works in product management) once told me that once you fall in love with the problem, any path you use to solve it will be interesting for you. 
-        </br></br>
-        I believe my true passion lies in helping others. Now the question is how I can marry it with business: whether through helping businesses manage products that solve real problems, helping nonprofits as a social impact consultant, or analyzing data to identify problems and how to solve them.</p>
-      </div>
-    </div>
-
-    <div class = "row py-3 row align-items-center">
-      <div class="col">
-        <h3>Languages</h3>
-        <p class = "text-muted">
-          <ul class="text-muted py-0 my-list">
-            <li>English: native proficiency</li>
-            <li>Spanish: professional working proficiency</li>
-            <li>Chinese: elementary proficiency</li>
-            <li>SQL, HTML, CSS: professional working proficiency</li>
-            <li>Python 3: elementary proficiency</li>
-          </ul>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="intro">
+        <h1>Hi, I’m <span>Sydney</span></h1>
+        <p class="thesis">I like making things <mark>work better for people.</mark></p>
+        <p class="bio">I’m drawn to problems that call for creativity, precision, and a little patience. At work, I bring people together to launch private markets funds&nbsp;- infrastructure credit, private equity, private credit, multi-asset solutions, and more. Outside of work, I’m usually making something, learning something, or traveling somewhere new with a&nbsp;camera.</p>
+        <p class="location label">
+          <svg aria-hidden="true" width="17" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10Q20 15 12 22Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+          New York, NY
         </p>
       </div>
+    </section>
+    <div class="divider">
+      <nav aria-label="Portfolio" class="clock off">
+        <a href="index.html">On the clock</a>
+        <a href="aboutme.html" aria-current="page">Off the clock</a>
+      </nav>
     </div>
-
-    <div class = "row py-3 row align-items-center">
-      <div class="col">
-        <h3>Cookie Crumbs</h3>
-        <p class = "text-muted">Sometimes I find random, fun articles on the internet or through friends! If you made it this far, enjoy these fun internet tidbits! (in order of decreasing seriousness)
-          <ul class="text-muted py-0 my-list">
-            <li>Against an Increasingly <a href="https://neustadt.fr/essays/against-a-user-hostile-web/" target="_blank">User-Hostile Web</a></li>
-            <li><a href="https://www.youtube.com/watch?feature=youtu.be&v=ewsGmhAjjjI" target="_blank">Aphantasia:</a> do you have it?</li>
-            <li>Using data to determine if your name is <a href="https://pudding.cool/2020/06/karen/" target="_blank">the next "Karen"</a></li>
-            <li>Does your state flag have <a href="https://www.reddit.com/r/Maps/comments/gai48z/does_their_state_flag_have_toes/" target="_blank">toes?</a></li>
-          </ul>
-        </p>
+    <section class="topic" id="travel" aria-labelledby="travel-heading">
+      <div class="section-head">
+        <h2 id="travel-heading"><mark>Travel</mark></h2>
+        <nav class="topics" aria-label="More off the clock sections">
+          <a href="#baking">Baking ↓</a>
+          <a href="#music">Music ↓</a>
+        </nav>
       </div>
-    </div>
-    
-    <footer>
-      <div class="container text-muted">
-          <p>Created by Sydney Cheng</p>
-          <p>For more information contact <a class="hyperlink" href="mailto: sydney.cheng@stern.nyu.edu">sydney.cheng@stern.nyu.edu</a></p>
+      <div class="gallery">
+        <a href="Resources/photos/jump.webp"><img loading="lazy" src="Resources/photos/jump.webp" alt="A swimmer leaping from a boulder into the sea">Midair</a>
+        <a href="Resources/photos/waterfront.webp"><img loading="lazy" src="Resources/photos/waterfront.webp" alt="Sydney smiling by the waterfront with a camera in her hands">By the waterfront</a>
+        <a href="Resources/photos/rocks.webp"><img loading="lazy" src="Resources/photos/rocks.webp" alt="Sunlight on turquoise water in a narrow gap between boulders">Between boulders</a>
+        <a href="Resources/photos/ridge.webp"><img loading="lazy" src="Resources/photos/ridge.webp" alt="Low clouds drifting over a lush green mountain ridge">Cloud cover</a>
+        <a href="Resources/photos/walkway.webp"><img loading="lazy" src="Resources/photos/walkway.webp" alt="A wooden path through ferns under a canopy of vines">A shady shortcut</a>
+        <a href="Resources/photos/cow.webp"><img loading="lazy" src="Resources/photos/cow.webp" alt="A brown cow looking through the branches toward the camera">A curious neighbor</a>
+        <a href="Resources/photos/break.webp"><img loading="lazy" src="Resources/photos/break.webp" alt="A person in mirrored goggles having a snack on the snow">Snack break</a>
+        <a href="Resources/photos/slopes.webp"><img loading="lazy" src="Resources/photos/slopes.webp" alt="Snowy hills and a tree-lined ski slope under a deep blue sky">Bluebird day</a>
       </div>
-  </footer>
+    </section>
+    <section class="topic" id="baking" aria-labelledby="baking-heading">
+      <div class="section-head"><h2 id="baking-heading">Baking</h2><a class="back" href="#travel">Travel ↑</a></div>
+      <div class="gallery">
+        <a class="feature piping" href="Resources/photos/decorating.webp"><img src="Resources/photos/decorating.webp" alt="Sydney piping green leaves around pink roses on a cake">Finishing touches</a>
+        <a class="feature" href="Resources/photos/roses.webp"><img src="Resources/photos/roses.webp" alt="Pink frosting roses and tiny purple flowers on an ivory cake">Piped roses</a>
+        <a href="Resources/photos/tarts.webp"><img src="Resources/photos/tarts.webp" alt="Two custard tarts topped with blackberries and mint">Blackberry tarts</a>
+        <a href="Resources/photos/macarons.webp"><img src="Resources/photos/macarons.webp" alt="Rows of lavender macarons on a baking mat">Lavender macarons</a>
+        <a href="Resources/photos/pikachu.webp"><img src="Resources/photos/pikachu.webp" alt="A yellow cake shaped like Pikachu with red cheeks">Pikachu cake</a>
+        <a href="Resources/photos/funfetti.webp"><img src="Resources/photos/funfetti.webp" alt="A frosted layer cake edged with rainbow sprinkles">Funfetti cake</a>
+      </div>
+    </section>
+    <section class="topic" id="music" aria-labelledby="music-heading">
+      <div class="section-head"><h2 id="music-heading">Music</h2><a class="back" href="#travel">Travel ↑</a></div>
+      <div class="gallery">
+        <a href="Resources/photos/guitar.webp"><img loading="lazy" src="Resources/photos/guitar-thumb.webp" width="600" height="450" alt="Sydney singing into a microphone and playing a white electric guitar for an audience">Vocals &amp; electric guitar</a>
+        <a href="Resources/photos/pedalboard.webp"><img loading="lazy" src="Resources/photos/pedalboard-thumb.webp" width="600" height="450" alt="A white electric guitar in the foreground with a pedalboard and cables on the wooden floor">Guitar &amp; pedalboard</a>
+      </div>
+    </section>
+    <dialog aria-labelledby="caption">
+      <form method="dialog"><button aria-label="Close photo" autofocus>×</button></form>
+      <img alt="">
+      <div class="controls">
+        <button aria-label="Previous photo">←</button>
+        <h2 id="caption" aria-live="polite"></h2>
+        <button aria-label="Next photo">→</button>
+      </div>
+    </dialog>
+  </main>
+  <footer><span class="label">The Sunday Edition</span><a href="index.html">Back on the clock</a></footer>
 </body>
-
-
-
 </html>
