@@ -137,8 +137,8 @@ dialog img { display: block; width: 100%; max-height: 70vh; object-fit: contain 
 dialog button { width: 48px; height: 48px; font-size: 1.75rem }
 dialog form { position: absolute; top: .7rem; right: .7rem; background: var(--paper); border-radius: 50% }
 .controls { padding: .6rem }
-.crumbs-header { border-bottom: 0 }
-.crumbs-header::after { display: none }
+.simple-header { border-bottom: 0 }
+.simple-header::after { display: none }
 .crumbs { padding: calc(4.8 * var(--unit)) 0 }
 .crumbs h1 { margin-block: .2em }
 .crumbs .deck { font-size: clamp(1.4rem,2.37vw,2.1rem) }
@@ -186,8 +186,7 @@ article ul { padding-left: 1.3em }
   .divider { margin-bottom: .5rem }
   .divider .clock { width: min(80%, 20rem); font-size: clamp(.8rem, 3.6vw, .94rem) }
   h1 { font-size: 14.4vw; margin: .16em 0; white-space: nowrap }
-  .intro h1 { font-size: 13.6vw; white-space: normal }
-  .intro h1 span { display: block }
+  .intro h1 { font-size: 13.6vw }
   .intro .label,h1 { text-align: center }
   .deck { max-width: none }
   .deck { font-size: clamp(1.4rem,6.4vw,1.8rem); text-wrap: balance }
