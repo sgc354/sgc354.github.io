@@ -5,6 +5,13 @@
   font-weight: 500;
   font-display: swap;
 }
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+}
 
 :root {
   --paper: #faf8f0;
@@ -69,7 +76,7 @@ header { position: relative; border-bottom: 1px solid; padding: max(12px,1.08em)
   margin: 0 0 .2em;
   letter-spacing: -.035em; word-spacing: .065em;
 }
-.intro h1 span { white-space: nowrap }
+.intro h1 span { font-style: italic; white-space: nowrap }
 .thesis { font: italic clamp(1.4rem, 2.38vw, 2.05rem)/1.2 var(--serif); letter-spacing: -.025em; text-wrap: balance }
 .location { display: flex; justify-content: center; gap: .5rem; align-items: center; font-size: .82rem }
 .location svg { margin: 0 }
