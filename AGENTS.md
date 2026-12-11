@@ -19,7 +19,7 @@
 
 Write in Sydney’s first-person voice. Keep it warm, approachable, and quietly ambitious. The shared opening line is “I like making things work better for people.” Ground professional claims in Sydney’s résumé and personal details in what she has shared.
 
-Preserve the Sunday Edition look with oversized editorial serif headings, restrained italic highlights, fine rules, oval portraits, and generous whitespace. Use the existing CSS variables and the starburst in `Resources/star.svg`.
+Preserve the Sunday Edition look with oversized editorial serif headings, restrained italic highlights, fine rules, oval portraits, and generous whitespace. Use the existing CSS variables.
 
 | Role | Hex | Source |
 | --- | --- | --- |
@@ -27,7 +27,6 @@ Preserve the Sunday Edition look with oversized editorial serif headings, restra
 | Navy text and controls | `#122444` | `--ink` |
 | Sage highlights | `#C4E49F` | `--sage` |
 | Gray-green dividers | `#B9BDB4` | `--line` |
-| Orange starburst | `#F2542C` | SVG stroke |
 
 Use optimized WebP copies in `Resources/photos/`. Preserve originals, strip private metadata from web copies, and write descriptive alt text. Check thumbnail crops and full-size gallery views.
 
