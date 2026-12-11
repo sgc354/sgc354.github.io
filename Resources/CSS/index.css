@@ -121,7 +121,7 @@ footer a { font: italic 1em var(--serif) }
 .topic { scroll-margin-top: 1rem; margin-bottom: clamp(1.5rem,3.5vw,3rem) }
 #baking .gallery { grid-template-columns: repeat(3,1fr) }
 #baking .gallery img { aspect-ratio: 1.45 }
-#music .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 38rem; gap: clamp(.6rem, 1.5vw, 1rem) }
+#music .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.6rem, 1.5vw, 1rem) }
 #music .gallery img { height: auto; aspect-ratio: 4 / 3 }
 #travel .gallery img { aspect-ratio: .8 }
 #travel .gallery a:first-child img { object-position: 32% center }
